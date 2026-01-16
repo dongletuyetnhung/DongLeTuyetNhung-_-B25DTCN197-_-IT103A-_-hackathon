@@ -1,0 +1,125 @@
+div{
+    background-color: rgb(133, 96, 96) ;
+    text-align: center;
+}
+div h1{
+    color: rgb(189, 154, 67);
+}
+div p{
+    color: rgb(243, 219, 161) ;
+}
+div button{
+  background-color: darkorange;  
+  color: white;
+}
+div button :hover{
+    background-color: rgb(245, 212, 171);
+}
+nav{
+    background-color: rgb(245, 208, 180);
+    transition: all;
+    box-shadow: 0 10px 20px rgba(240, 217, 180, 0.08);
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: block;
+    unicode-bidi: isolate;
+    
+  
+}
+nav h1{
+  color: rgb(134, 4, 30);
+}
+nav .b{
+background-color:rgb(245, 110, 135) ;
+
+}
+header{
+    background-color:rgb(245, 208, 180);
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: block;
+    unicode-bidi: isolate;
+}
+header h1{
+    color: rgb(134, 4, 30);
+}
+header .c{
+    background-color: rgb(245, 110, 135);
+}
+table thead{
+    background-color: darkorange;
+    color: white;
+}
+table tbody{
+    background-color: rgb(246, 235, 222);
+}
+table tbody th{
+    color: rgb(239, 69, 60);
+}
+table{
+    
+    max-width: 1000px;
+    margin: 50px auto;
+    
+}
+table :hover td{
+    background-color: rgb(245, 166, 110);
+}
+h1{
+    color: darkred;
+    text-align: center;
+}
+i{
+    background-color: rgb(244, 154, 118);
+    color: white;
+   
+   
+}
+body{
+    text-align: center;
+}
+form{
+    background-color: bisque;
+    text-align: center;
+max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+label{
+    color: brown;
+}
+input :focus{
+    background-color: blanchedalmond;
+}
+form h1{
+    color: brown;
+}
+button{
+    background-color: darkorange;
+    color: white;
+}
+button :hover{
+    background-color:rgb(245, 212, 171) ;
+}
+.box{
+    background-color: bisque;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+    
+}
+.box p{
+    color: black;
+}
+.box h1{
+    color: brown;
+}
+footer{
+    background-color: rgb(80, 36, 36);
+    color: burlywood;
+    text-align: center;
+}
